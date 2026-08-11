@@ -1,0 +1,11 @@
+path: ../Data/object_detection
+
+train: images/train_part1
+val: images/val
+test: images/test
+
+names:
+  0: window
+  1: door
+  2: tower
+  3: fronton

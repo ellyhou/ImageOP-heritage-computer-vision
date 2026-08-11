@@ -1,0 +1,354 @@
+filename,image_width,image_height,monument_id,monument_name,building_type,quality_flag,view_type,classification_split,mae_included,mae_excluded_reason,mae_split
+100_0046.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,false,environment_dominant,excluded
+100_0047.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,false,environment_dominant,excluded
+100_0048.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,false,environment_dominant,excluded
+100_0049.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,false,environment_dominant,excluded
+100_0050.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,rotated,train,true,,train
+100_0099.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0100.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0101.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0102.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0103.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0104.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0105.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,oblique,train,true,,train
+100_0106.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,oblique,train,true,,train
+100_0107.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,oblique,train,true,,train
+100_0108.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,oblique,train,true,,train
+100_0109.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,oblique,train,true,,train
+100_0110.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,oblique,train,true,,train
+100_0111.JPG,4608,3456,M_01,Church of Our Lady of Nazareth,church,good,frontal,train,true,,train
+100_0115.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,usable,rotated,train,true,,train
+100_0116.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,usable,rotated,train,true,,train
+100_0117.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,usable,oblique,train,true,,train
+100_0118.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,usable,frontal,train,true,,train
+100_0119.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,bad,oblique,train,true,,train
+100_0163.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,usable,oblique,train,false,too_distant,excluded
+100_0164.JPG,4608,3456,M_17,Church of Our Lady of Mercy (Cachoeira do Campo),church,usable,oblique,train,false,too_distant,excluded
+100_0167.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0168.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0169.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0170.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0171.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,frontal,test,true,,test
+100_0172.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,frontal,test,true,,test
+100_0173.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,frontal,test,true,,test
+100_0174.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,frontal,test,true,,test
+100_0175.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,frontal,test,true,,test
+100_0176.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0177.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0216.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0217.JPG,4608,3456,M_02,Church of Our Lady of Sorrows,church,usable,oblique,test,true,,test
+100_0271.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0272.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0273.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,rotated,test,true,,train
+100_0304.JPG,4608,3456,M_21,Chapel of Lord of Bonfim,chapel,good,frontal,train,true,,train
+100_0305.JPG,4608,3456,M_21,Chapel of Lord of Bonfim,chapel,good,oblique,train,true,,train
+100_0306.JPG,4608,3456,M_21,Chapel of Lord of Bonfim,chapel,good,oblique,train,true,,train
+100_0310.JPG,4608,3456,M_21,Chapel of Lord of Bonfim,chapel,good,oblique,train,true,,train
+100_0312.JPG,4608,3456,M_21,Chapel of Lord of Bonfim,chapel,good,oblique,train,true,,train
+100_0313.JPG,4608,3456,M_21,Chapel of Lord of Bonfim,chapel,good,oblique,train,true,,train
+100_0316.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,oblique,val,true,,train
+100_0319.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,frontal,val,true,,train
+100_0320.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,frontal,val,true,,train
+100_0325.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,frontal,val,true,,train
+100_0326.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,frontal,val,true,,train
+100_0327.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,oblique,val,true,,train
+100_0332.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,oblique,val,true,,train
+100_0335.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,oblique,val,true,,train
+100_0338.JPG,4608,3456,M_22,Chapel of the Dry Bridge Pass,chapel,good,oblique,val,true,,train
+100_0351.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,bad,partial,train,false,insufficient_image_quality,excluded
+100_0352.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,bad,partial,train,false,insufficient_image_quality,excluded
+100_0353.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,bad,partial,train,false,insufficient_image_quality,excluded
+100_0354.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,usable,partial,train,true,,train
+100_0355.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,usable,partial,train,true,,train
+100_0356.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,usable,partial,train,true,,train
+100_0423.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,bad,partial,train,false,insufficient_image_quality,excluded
+100_0424.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,usable,partial,train,false,insufficient_image_quality,excluded
+100_0430.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0438.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0439.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0440.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0441.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0442.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0450.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0451.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,rotated,test,true,,train
+100_0452.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,rotated,test,true,,train
+100_0453.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0454.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,true,,train
+100_0466.JPG,4608,3456,M_04,Church of Saint Francis of Assisi,church,good,partial,train,true,,train
+100_0467.JPG,4608,3456,M_04,Church of Saint Francis of Assisi,church,good,partial,train,true,,train
+100_0468.JPG,4608,3456,M_04,Church of Saint Francis of Assisi,church,good,partial,train,true,,train
+100_0550.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,partial,train,true,,train
+100_0551.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,partial,train,true,,train
+100_0557.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,partial,train,true,,train
+100_0593.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,rotated,train,true,,train
+100_0594.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,oblique,train,true,,train
+100_0595.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,oblique,train,true,,train
+100_0596.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,rotated,train,true,,train
+100_0597.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,oblique,train,true,,train
+100_0602.JPG,4608,3456,,,church,good,partial,train,false,too_distant,excluded
+100_0603.JPG,4608,3456,M_18,Church of Our Lady of Sorrows of Mount Calvary,church,good,oblique,val,true,,train
+100_0604.JPG,4608,3456,M_18,Church of Our Lady of Sorrows of Mount Calvary,church,good,oblique,val,true,,train
+100_0611.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,oblique,train,true,,train
+100_0613.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,oblique,train,true,,train
+100_0614.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,usable,oblique,train,true,,train
+100_0632.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,good,oblique,val,false,too_distant,excluded
+100_0646.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,false,facade_not_visible,excluded
+100_0647.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,false,facade_not_visible,excluded
+100_0648.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,good,oblique,train,false,too_distant,excluded
+100_0649.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,good,oblique,train,false,too_distant,excluded
+100_0650.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,good,oblique,train,false,too_distant,excluded
+100_0651.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,false,facade_not_visible,excluded
+100_0683.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_0684.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_0685.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_0686.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_0687.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_0688.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_0693.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,oblique,train,true,,test
+100_0694.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,oblique,train,true,,test
+100_0698.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,oblique,val,false,environment_dominant,excluded
+100_0699.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,oblique,val,false,environment_dominant,excluded
+100_0700.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,oblique,val,false,environment_dominant,excluded
+100_0708.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,rotated,val,true,,test
+100_0709.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,rotated,val,true,,test
+100_0715.JPG,4608,3456,,,church,usable,partial,train,false,too_distant,excluded
+100_0718.JPG,4608,3456,,,church,usable,partial,train,false,too_distant,excluded
+100_0719.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,oblique,val,true,,test
+100_0730.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,oblique,val,true,,test
+100_0731.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,usable,oblique,val,true,,test
+100_0736.JPG,4608,3456,M_23,Chapel of the Governors Palace,chapel,good,oblique,train,true,,train
+100_0737.JPG,4608,3456,M_23,Chapel of the Governors Palace,chapel,good,oblique,train,true,,train
+100_0741.JPG,4608,3456,M_23,Chapel of the Governors Palace,chapel,good,oblique,train,true,,train
+100_0744.JPG,4608,3456,M_04,Church of Saint Francis of Assisi,church,good,partial,train,true,,train
+100_0745.JPG,4608,3456,M_04,Church of Saint Francis of Assisi,church,good,partial,train,true,,train
+100_0757.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,good,partial,test,false,environment_dominant,excluded
+100_0758.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,good,partial,test,false,environment_dominant,excluded
+100_0788.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,good,oblique,test,true,,train
+100_0789.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,usable,oblique,test,true,,train
+100_0790.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,usable,oblique,test,true,,train
+100_0805.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,good,rotated,test,true,,train
+100_0816.JPG,4608,3456,M_08,Sanctuary of Our Lady of Conception,church,good,rotated,test,true,,train
+100_0842.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,partial,train,true,,train
+100_0847.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,partial,train,true,,train
+100_0861.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,good,partial,train,true,,train
+100_0862.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,partial,train,true,,train
+100_0863.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,partial,train,true,,train
+100_0864.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,oblique,train,false,too_distant,excluded
+100_0867.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,oblique,train,true,,train
+100_0868.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,oblique,train,true,,train
+100_0875.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,partial,train,false,too_distant,excluded
+100_0902.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,oblique,train,true,,test
+100_0906.JPG,4608,3456,M_19,Church of Saint Joseph,church,bad,oblique,train,false,insufficient_image_quality,excluded
+100_0907.JPG,4608,3456,M_19,Church of Saint Joseph,church,bad,oblique,train,false,insufficient_image_quality,excluded
+100_0912.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,good,partial,val,false,too_distant,excluded
+100_0916.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,bad,frontal,train,false,insufficient_image_quality,excluded
+100_0917.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,bad,frontal,train,false,insufficient_image_quality,excluded
+100_0924.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,oblique,train,true,,train
+100_0925.JPG,4608,3456,M_06,Church of Saint Francis of Paula,church,usable,oblique,train,true,,train
+100_0949.JPG,4608,3456,M_24,Chapel of Saint Anthony,chapel,bad,rotated,test,true,,test
+100_0950.JPG,4608,3456,M_24,Chapel of Saint Anthony,chapel,bad,rotated,test,true,,test
+100_0951.JPG,4608,3456,M_24,Chapel of Saint Anthony,chapel,bad,rotated,test,true,,test
+100_1006.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1007.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1008.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1024.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1025.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1026.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1042.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,frontal,train,true,,train
+100_1043.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,frontal,train,true,,train
+100_1044.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,frontal,train,true,,train
+100_1064.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,frontal,train,true,,train
+100_1065.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,frontal,train,true,,train
+100_1071.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1072.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1073.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,good,oblique,train,true,,train
+100_1074.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,usable,oblique,train,true,,train
+100_1075.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,usable,oblique,train,true,,train
+100_1076.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,usable,oblique,train,true,,train
+100_1077.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,bad,frontal,train,true,,train
+100_1078.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,usable,frontal,train,true,,train
+100_1079.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,usable,frontal,train,true,,train
+100_1080.JPG,4608,3456,M_25,Chapel of the Saint Kings,chapel,usable,partial,train,true,,train
+100_1099.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1100.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1101.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1117.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1118.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1126.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,frontal,train,true,,train
+100_1127.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,rotated,train,true,,train
+100_1134.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,rotated,train,true,,train
+100_1137.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1138.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,bad,oblique,train,true,,train
+100_1144.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,partial,train,true,,train
+100_1147.JPG,4608,3456,M_26,Chapel of Saint Joseph,chapel,usable,oblique,train,true,,train
+100_1154.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,usable,partial,train,true,,train
+100_1155.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,usable,partial,train,true,,train
+100_1156.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,usable,partial,train,true,,train
+100_1164.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,frontal,train,true,,train
+100_1165.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,frontal,train,true,,train
+100_1166.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,frontal,train,true,,train
+100_1167.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,frontal,train,true,,train
+100_1168.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,frontal,train,true,,train
+100_1169.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,frontal,train,true,,train
+100_1185.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,oblique,train,true,,train
+100_1186.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,oblique,train,true,,train
+100_1205.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,true,,train
+100_1206.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,true,,train
+100_1207.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,true,,train
+100_1208.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,true,,train
+100_1239.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,frontal,test,true,,train
+100_1240.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1241.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1242.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1245.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1246.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,oblique,test,true,,train
+100_1247.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,oblique,test,true,,train
+100_1248.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,oblique,test,true,,train
+100_1251.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,oblique,test,true,,train
+100_1257.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1258.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1259.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1260.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1261.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1262.JPG,4608,3456,M_27,Chapel of Our Lady of Piety,chapel,good,rotated,test,true,,train
+100_1263.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1264.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1265.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1266.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1267.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1268.JPG,4608,3456,M_14,Church of Saint Gonçalo,church,good,partial,train,false,facade_not_visible,excluded
+100_1276.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,oblique,train,true,,train
+100_1277.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,oblique,train,true,,train
+100_1278.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,oblique,train,true,,train
+100_1279.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,oblique,train,true,,train
+100_1314.JPG,4608,3456,M_28,Chapel of Our Lady of Conception,chapel,good,rotated,train,true,,train
+100_1318.JPG,4608,3456,M_28,Chapel of Our Lady of Conception,chapel,good,rotated,train,true,,train
+100_1319.JPG,4608,3456,M_28,Chapel of Our Lady of Conception,chapel,good,frontal,train,true,,train
+100_1320.JPG,4608,3456,M_28,Chapel of Our Lady of Conception,chapel,good,rotated,train,true,,train
+100_1324.JPG,4608,3456,M_28,Chapel of Our Lady of Conception,chapel,good,rotated,train,true,,train
+100_1325.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1326.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1329.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,frontal,val,true,,train
+100_1330.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1334.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1335.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1340.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1350.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1351.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,oblique,val,true,,train
+100_1352.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,rotated,val,true,,train
+100_1353.JPG,4608,3456,M_29,Church of Our Lady of Mercy,chapel,good,rotated,val,true,,train
+100_1355.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1370.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,bad,partial,train,false,insufficient_image_quality,excluded
+100_1371.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1372.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,bad,partial,train,false,insufficient_image_quality,excluded
+100_1377.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,partial,train,true,,train
+100_1378.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,partial,train,true,,train
+100_1391.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,oblique,train,true,,train
+100_1392.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,oblique,train,true,,train
+100_1393.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,partial,train,true,,train
+100_1394.JPG,4608,3456,M_10, Church of Saint Anthony of Casa Branca,church,usable,partial,train,true,,train
+100_1430.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,partial,train,false,too_distant,excluded
+100_1431.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,partial,train,false,too_distant,excluded
+100_1434.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_1435.JPG,4608,3456,M_07,Church of Our Lady of Mount Carmel,church,good,partial,train,true,,test
+100_1450.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,frontal,val,true,,train
+100_1451.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,frontal,val,true,,train
+100_1452.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,partial,val,true,,train
+100_1453.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,frontal,val,true,,train
+100_1468.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,frontal,val,true,,train
+100_1469.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,frontal,val,true,,train
+100_1470.JPG,4608,3456,M_11,Church of Good Jesus of Matosinhos and Saint Michael and Souls,church,good,frontal,val,true,,train
+100_1471.JPG,4608,3456,M_12,Church of Saint Efigenia,church,good,partial,train,true,,train
+100_1472.JPG,4608,3456,M_12,Church of Saint Efigenia,church,good,partial,train,true,,train
+100_1488.JPG,4608,3456,M_12,Church of Saint Efigenia,church,good,oblique,train,true,,train
+100_1492.JPG,4608,3456,M_12,Church of Saint Efigenia,church,good,rotated,train,true,,train
+100_1502.JPG,4608,3456,M_06, Church of Saint Francis of Paula,church,good,oblique,train,false,too_distant,excluded
+100_1503.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,oblique,train,false,too_distant,excluded
+100_1505.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,oblique,train,false,too_distant,excluded
+100_1506.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,oblique,train,false,too_distant,excluded
+100_1507.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,oblique,train,false,too_distant,excluded
+100_1508.JPG,4608,3456,M_06, Church of Saint Francis of Paula,church,good,frontal,train,false,too_distant,excluded
+100_1511.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,good,oblique,train,false,too_distant,excluded
+100_1512.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,good,oblique,train,false,too_distant,excluded
+100_1513.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,oblique,train,false,too_distant,excluded
+100_1514.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,oblique,train,false,too_distant,excluded
+100_1515.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,oblique,train,false,too_distant,excluded
+100_1520.JPG,4608,3456,,,church,good,partial,train,false,too_distant,excluded
+100_1521.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,good,oblique,val,false,too_distant,excluded
+100_1522.JPG,4608,3456,M_13,Church of Our Lady of Mercy and Compassion,church,good,oblique,val,false,too_distant,excluded
+100_1523.JPG,4608,3456,M_06, Church of Saint Francis of Paula,church,good,frontal,train,false,too_distant,excluded
+100_1524.JPG,4608,3456,M_06, Church of Saint Francis of Paula,church,good,frontal,train,false,too_distant,excluded
+100_1525.JPG,4608,3456,M_19,Church of Saint Joseph,church,good,oblique,train,false,too_distant,excluded
+100_1526.JPG,4608,3456,M_15,Church of Our Lady of the Rosary,church,good,oblique,train,false,too_distant,excluded
+100_1527.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,false,too_distant,excluded
+100_1528.JPG,4608,3456,M_03,Basilica of Our Lady of Pilar,church,good,partial,test,false,too_distant,excluded
+100_1529.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,oblique,train,false,too_distant,excluded
+100_1530.JPG,4608,3456,M_05,Church of Our Lady of Mercy and Pardons,church,good,oblique,train,false,too_distant,excluded
+100_1557.JPG,4608,3456,M_16,Church of Saint Bartholomew,church,good,oblique,train,true,,train
+100_1558.JPG,4608,3456,M_16,Church of Saint Bartholomew,church,good,oblique,train,true,,train
+100_1564.JPG,4608,3456,M_16,Church of Saint Bartholomew,church,good,oblique,train,true,,train
+100_1569.JPG,4608,3456,M_16,Church of Saint Bartholomew,church,good,oblique,train,true,,train
+100_1591.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,usable,oblique,train,true,,train
+100_1595.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,usable,oblique,train,true,,train
+100_1596.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,usable,oblique,train,true,,train
+100_1600.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,frontal,train,true,,train
+100_1603.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,frontal,train,true,,train
+100_1606.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,frontal,train,true,,train
+100_1609.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,oblique,train,true,,train
+100_1616.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,oblique,train,true,,train
+100_1617.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,oblique,train,true,,train
+100_1620.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,frontal,train,true,,train
+100_1621.JPG,4608,3456,M_20,Church of Our Lady of Mercy (São Bartolomeu),church,good,oblique,train,true,,train
+100_1629.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,frontal,train,true,,train
+100_1630.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,frontal,train,true,,train
+100_1647.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,partial,train,false,environment_dominant,excluded
+100_1648.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,partial,train,false,environment_dominant,excluded
+100_1649.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,partial,train,false,environment_dominant,excluded
+100_1650.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,partial,train,false,environment_dominant,excluded
+100_1651.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,partial,train,false,environment_dominant,excluded
+100_1653.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,oblique,train,true,,train
+100_1654.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,oblique,train,true,,train
+100_1662.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,oblique,train,true,,train
+100_1663.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,oblique,train,true,,train
+100_1664.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,oblique,train,true,,train
+100_1665.JPG,4608,3456,M_09,Church of Saint Anthony of Leite,church,usable,oblique,train,true,,train
+100_1666.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1667.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1668.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1669.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1670.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1689.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1690.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1691.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,oblique,train,true,,train
+100_1693.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,frontal,train,true,,train
+100_1697.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,rotated,train,true,,train
+100_1698.JPG,4608,3456,M_30, Chapel of Our Lady of Good Dispatch,chapel,usable,rotated,train,true,,train
+100_1699.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,good,partial,train,true,,train
+100_1700.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,good,partial,train,true,,train
+100_1701.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,good,partial,train,true,,train
+100_1702.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1703.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1704.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1705.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1706.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1707.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1714.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1715.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1716.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,true,,train
+100_1717.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1718.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1719.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1720.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1721.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,bad,oblique,train,false,insufficient_image_quality,excluded
+100_1723.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,false,environment_dominant,excluded
+100_1724.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,false,environment_dominant,excluded
+100_1725.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,frontal,train,false,environment_dominant,excluded
+100_1726.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,rotated,train,true,,train
+100_1727.JPG,4608,3456,M_31,Chapel of Saint Luzia,chapel,usable,rotated,train,true,,train
+100_1741.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,oblique,train,true,,train
+100_1742.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,oblique,train,true,,train
+100_1743.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,frontal,train,true,,train
+100_1747.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,rotated,train,true,,train
+100_1748.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,oblique,train,true,,train
+100_1751.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,oblique,train,true,,train
+100_1756.JPG,4608,3456,M_32,Church of Our Lady of Piety,chapel,good,oblique,train,true,,train
